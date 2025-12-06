@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: dsausa-telegram-bot
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python dsausa_bot_fixed.py"
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        value: "[123456789]"
+      - key: PYTHON_VERSION
+        value: "3.11.0"
